@@ -277,7 +277,7 @@
     if (cfg.shop_tagline) {
       el("shopTagline").textContent = cfg.shop_tagline;
     }
-    const exeUrl = (cfg.exe_download_url || "https://github.com/akiltermizi-glitch/plugnplay-my/releases/latest/download/Plugnplay.MY.exe").trim();
+    const exeUrl = (cfg.exe_download_url || "https://github.com/plugnplay-my/plugnplay-my.github.io/releases/latest/download/Plugnplay.MY.exe").trim();
     if (exeUrl) {
       if (el("exeDownloadBtn")) el("exeDownloadBtn").href = exeUrl;
       if (el("headerDownloadExeBtn")) el("headerDownloadExeBtn").href = exeUrl;

@@ -67,7 +67,7 @@ def save_config(new_cfg: dict[str, Any], root_dir: Path = ROOT_DIR) -> dict[str,
         "exe_download_url": str(
             new_cfg.get("exe_download_url")
             or existing_cfg.get("exe_download_url")
-            or "https://github.com/akiltermizi-glitch/plugnplay-my/releases/latest/download/Plugnplay.MY.exe"
+            or "https://github.com/plugnplay-my/plugnplay-my.github.io/releases/latest/download/Plugnplay.MY.exe"
         ).strip(),
         "default_hdd_gb": int(new_cfg.get("default_hdd_gb") or 500),
         "hdd_packages": [
